@@ -9,7 +9,7 @@ import Sidebar from '@/components/includes/Sidebar.vue';
 import Footer from '@/components/includes/Footer.vue';
 
 import Test from '@/components/pages/Test.vue';
-import Student from '@/components/pages/Student.vue';
+import Student from '@/components/pages/student.vue';
 
 import { createRouter, createWebHistory } from 'vue-router';
 const routes = [
