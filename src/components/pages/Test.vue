@@ -77,7 +77,7 @@ import Swal from 'sweetalert2';
 import { h, ref, reactive, onMounted } from 'vue';
 import { apiGetTestsWithDetails, apiCreateTest, apiReadTest, apiUpdateTest, apiDeleteTest } from '@/functions/api/test';
 import { CloseModal, LoadingModal, MessageModal } from "@/functions/swal";
-import CustomTable from '@/components/includes/controls/customtable.vue';
+import CustomTable from '@/components/includes/controls/CustomTable.vue';
 
 const tests = ref([]);
 const columns = [

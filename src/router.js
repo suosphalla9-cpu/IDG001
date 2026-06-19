@@ -9,6 +9,7 @@ import Sidebar from '@/components/includes/Sidebar.vue';
 import Footer from '@/components/includes/Footer.vue';
 
 import Test from '@/components/pages/Test.vue';
+import Student from '@/components/pages/Student.vue';
 
 import { createRouter, createWebHistory } from 'vue-router';
 const routes = [
@@ -32,17 +33,6 @@ const routes = [
         // The authentication state will be handled in the SignOut component.
     },
     {
-        path: '/dashboard',
-        name: 'Dashboard',
-        components: {
-            navbar: Navbar,
-            sidebar: Sidebar,
-            footer: Footer,
-            default: Dashboard,
-        },
-        meta: { guarded: true },
-    },
-     {
         path: '/profile',
         name: 'Profile',
         components: {
@@ -54,13 +44,35 @@ const routes = [
         meta: { guarded: true },
     },
     {
-        path: '/test',
+        path: '/dashboard',
+        name: 'Dashboard',
+        components: {
+            navbar: Navbar,
+            sidebar: Sidebar,
+            footer: Footer,
+            default: Dashboard,
+        },
+        meta: { guarded: true },
+    },
+    {
+        path: '/tests',
         name: 'Tests',
         components: {
             navbar: Navbar,
             sidebar: Sidebar,
             footer: Footer,
             default: Test,
+        },
+        meta: { guarded: true },
+    },
+    {
+        path: '/students',
+        name: 'Students',
+        components: {
+            navbar: Navbar,
+            sidebar: Sidebar,
+            footer: Footer,
+            default: Student,
         },
         meta: { guarded: true },
     },
